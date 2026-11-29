@@ -1,0 +1,17 @@
+{
+  "abs_error": 0.0046,
+  "backend": "ibm_kingston",
+  "calibration_applied": false,
+  "case_id": "wstate_alg_30__X_10000_shots_seed_45_group_3",
+  "engine_version": "0.1.8",
+  "ideal_expectation": 0.0,
+  "mitigated_expectation": -0.0046,
+  "num_qubits": 30,
+  "observable": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+  "protocol": "three_scale",
+  "raw_hardware_expectation": -0.0046,
+  "shots": 10000,
+  "status": "COMPLETED",
+  "total_shots": 10000,
+  "unmitigated_expectation": -0.0046
+}

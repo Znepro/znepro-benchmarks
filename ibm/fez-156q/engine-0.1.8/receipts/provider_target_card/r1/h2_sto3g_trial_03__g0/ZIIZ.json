@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "h2_sto3g_trial_03",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/h2_sto3g_trial_03__g0/ZIIZ",
+  "mitigated_expectation": -0.9510380911283509,
+  "observable": "ZIIZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.9583403914642069,
+  "raw_hardware_expectation": -0.9334818617810977,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "ZIIZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.9334818617810977
+}

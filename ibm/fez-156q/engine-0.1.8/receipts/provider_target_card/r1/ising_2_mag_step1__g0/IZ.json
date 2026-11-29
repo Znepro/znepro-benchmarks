@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "ising_2_mag_step1",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/ising_2_mag_step1__g0/IZ",
+  "mitigated_expectation": 0.9572662639952465,
+  "observable": "IZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.9321620727816792,
+  "raw_hardware_expectation": 0.9079218106995884,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.9079218106995884
+}

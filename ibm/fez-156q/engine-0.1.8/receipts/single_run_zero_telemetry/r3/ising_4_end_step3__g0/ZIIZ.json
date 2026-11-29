@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "ising_4_end_step3",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/ising_4_end_step3__g0/ZIIZ",
+  "mitigated_expectation": -0.802888273836205,
+  "observable": "ZIIZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.7699709588015017,
+  "raw_hardware_expectation": -0.75830078125,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "ZIIZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.75830078125
+}

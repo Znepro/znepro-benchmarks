@@ -1,0 +1,20 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "100_mirror_brickwork_d8",
+  "circuit": "mirror_brickwork_d8",
+  "engine_version": "0.1.8",
+  "local_id": "r2/100_mirror_brickwork_d8/ZZZZ",
+  "mitigated_expectation": 0.9970877704178424,
+  "observable": "ZZZZ",
+  "prior_engine": "0.1.4",
+  "prior_mitigated_expectation": 0.9999989999990085,
+  "raw_hardware_expectation": 0.7060546875,
+  "reference": 1.0,
+  "round": 2,
+  "status": "COMPLETED",
+  "target_observable": "ZZZZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.7060546875,
+  "width": 100
+}

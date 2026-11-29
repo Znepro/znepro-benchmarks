@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "diag_asymmetric_3q",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/diag_asymmetric_3q__g0/IZZ",
+  "mitigated_expectation": -0.2881167402078273,
+  "observable": "IZZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.3113035506890455,
+  "raw_hardware_expectation": -0.28662109375,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "IZZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.28662109375
+}

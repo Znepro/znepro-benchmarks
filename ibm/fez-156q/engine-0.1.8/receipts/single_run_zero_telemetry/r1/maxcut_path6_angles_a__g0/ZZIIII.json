@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "maxcut_path6_angles_a",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/maxcut_path6_angles_a__g0/ZZIIII",
+  "mitigated_expectation": -0.11857305522917609,
+  "observable": "ZZIIII",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.1249030486836043,
+  "raw_hardware_expectation": -0.1162109375,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "ZZIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.1162109375
+}

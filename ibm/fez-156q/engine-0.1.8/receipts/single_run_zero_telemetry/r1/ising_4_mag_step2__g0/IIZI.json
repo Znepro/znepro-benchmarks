@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "ising_4_mag_step2",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/ising_4_mag_step2__g0/IIZI",
+  "mitigated_expectation": 0.9718479857445541,
+  "observable": "IIZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.9697606018935695,
+  "raw_hardware_expectation": 0.9521484375,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IIZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.9521484375
+}

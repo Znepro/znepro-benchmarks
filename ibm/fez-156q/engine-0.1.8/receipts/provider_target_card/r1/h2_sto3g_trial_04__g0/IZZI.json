@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "h2_sto3g_trial_04",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/h2_sto3g_trial_04__g0/IZZI",
+  "mitigated_expectation": -0.9295064360320549,
+  "observable": "IZZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.9376110022069198,
+  "raw_hardware_expectation": -0.9047525868411578,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IZZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.9047525868411578
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "100_ghz_ladder_local_zz",
+  "circuit": "ghz_ladder_local_zz",
+  "engine_version": "0.1.8",
+  "local_id": "r2/100_ghz_ladder_local_zz/ZZ",
+  "mitigated_expectation": 0.9167077084431415,
+  "observable": "ZZ",
+  "prior_engine": "0.1.4",
+  "prior_mitigated_expectation": 0.9922391498885043,
+  "raw_hardware_expectation": 0.91064453125,
+  "reference": 1.0,
+  "round": 2,
+  "status": "COMPLETED",
+  "target_observable": "IIIIIIIIIIIIIIIIIIIIIIIZZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.91064453125,
+  "width": 100
+}

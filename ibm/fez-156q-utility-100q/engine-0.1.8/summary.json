@@ -1,0 +1,17 @@
+{
+  "arms": {
+    "in_session_card": 0.009012666177988163,
+    "provider_target_card": 0.013124979061902976,
+    "single_run_zero_telemetry": 0.09035812398055991
+  },
+  "device": "IBM Fez (156Q Heron r2)",
+  "engine_version": "0.1.8",
+  "in_session_by_width": {
+    "100": 0.011401330452183845,
+    "50": 0.004295752452186048,
+    "80": 0.011340915629594593
+  },
+  "prior_engine": "0.1.4",
+  "receipts": 243,
+  "rounds": 3
+}

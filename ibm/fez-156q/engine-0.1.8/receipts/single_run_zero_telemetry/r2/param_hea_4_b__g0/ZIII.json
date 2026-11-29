@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "param_hea_4_b",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r2/param_hea_4_b__g0/ZIII",
+  "mitigated_expectation": 0.6087704646001076,
+  "observable": "ZIII",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.627823213255688,
+  "raw_hardware_expectation": 0.6025390625,
+  "round": 2,
+  "status": "COMPLETED",
+  "target_observable": "ZIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.6025390625
+}

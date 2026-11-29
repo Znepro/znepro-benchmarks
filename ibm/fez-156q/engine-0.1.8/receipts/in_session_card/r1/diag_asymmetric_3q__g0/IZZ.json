@@ -1,0 +1,18 @@
+{
+  "arm": "in_session_card",
+  "calibration_applied": true,
+  "case_id": "diag_asymmetric_3q",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/diag_asymmetric_3q__g0/IZZ",
+  "mitigated_expectation": -0.29457296629306945,
+  "observable": "IZZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.30652165286779093,
+  "raw_hardware_expectation": -0.2822232030395665,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IZZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.2822232030395665
+}

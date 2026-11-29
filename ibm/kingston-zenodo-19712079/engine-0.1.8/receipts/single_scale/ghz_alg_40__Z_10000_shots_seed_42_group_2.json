@@ -1,0 +1,17 @@
+{
+  "abs_error": 0.38303697278512006,
+  "backend": "ibm_kingston",
+  "calibration_applied": false,
+  "case_id": "ghz_alg_40__Z_10000_shots_seed_42_group_2",
+  "engine_version": "0.1.8",
+  "ideal_expectation": 1.0,
+  "mitigated_expectation": 0.6169630272148799,
+  "num_qubits": 40,
+  "observable": "ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ",
+  "protocol": "single_scale",
+  "raw_hardware_expectation": 0.2598,
+  "shots": 10000,
+  "status": "COMPLETED",
+  "total_shots": 10000,
+  "unmitigated_expectation": 0.2598
+}

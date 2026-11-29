@@ -1,0 +1,20 @@
+{
+  "arm": "in_session_card",
+  "calibration_applied": true,
+  "case_id": "50_ghz_ladder_local_zz",
+  "circuit": "ghz_ladder_local_zz",
+  "engine_version": "0.1.8",
+  "local_id": "r3/50_ghz_ladder_local_zz/ZZZZ",
+  "mitigated_expectation": 1.0,
+  "observable": "ZZZZ",
+  "prior_engine": "0.1.4",
+  "prior_mitigated_expectation": 1.0,
+  "raw_hardware_expectation": 1.0077536292899985,
+  "reference": 1.0,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "ZZIZZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 1.0077536292899985,
+  "width": 50
+}

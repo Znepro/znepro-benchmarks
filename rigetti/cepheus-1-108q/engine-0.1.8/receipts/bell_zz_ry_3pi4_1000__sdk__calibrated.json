@@ -1,0 +1,15 @@
+{
+  "calibration_applied": true,
+  "case_id": "bell_zz_ry_3pi4_1000",
+  "device": "Cepheus-1-108Q",
+  "engine_version": "0.1.8",
+  "local_id": "bell_zz_ry_3pi4_1000__sdk__calibrated",
+  "mitigated_expectation": -0.7050508473455186,
+  "observable": "ZZ",
+  "prior_engine": "0.1.1",
+  "prior_mitigated_expectation": -0.7063935672188884,
+  "raw_hardware_expectation": -0.682,
+  "status": "COMPLETED",
+  "total_shots": 1000,
+  "unmitigated_expectation": -0.682
+}

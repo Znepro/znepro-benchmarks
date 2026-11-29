@@ -1,0 +1,18 @@
+{
+  "arm": "in_session_card",
+  "calibration_applied": true,
+  "case_id": "ising_4_mag_step2",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/ising_4_mag_step2__g0/IZII",
+  "mitigated_expectation": 0.5040812463354947,
+  "observable": "IZII",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.4618843850796026,
+  "raw_hardware_expectation": 0.4563206577595067,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IZII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.4563206577595067
+}

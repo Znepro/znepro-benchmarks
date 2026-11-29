@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "h2_sto3g_trial_05",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/h2_sto3g_trial_05__g0/IIZI",
+  "mitigated_expectation": -0.9448262924093518,
+  "observable": "IIZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.9366506579800485,
+  "raw_hardware_expectation": -0.935546875,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "IIZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.935546875
+}

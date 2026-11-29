@@ -1,5 +1,15 @@
 # Releases
 
+## engine 0.1.8 replay
+
+Engine 0.1.8 rescores stored hardware histograms. It does not add processor shots and it does not replace the engine 0.1.3 or 0.1.4 releases.
+
+On IBM Fez, the 25-case zero-telemetry mean absolute error is 0.054999, compared with 0.061687 for engine 0.1.3. For `qaoa_maxcut`, the in-session mean is 0.033372, the provider-card mean is 0.050780, and the zero-telemetry mean is 0.044447. `parametric_circuits` in-session is 0.010781. The VQE, QAOA, and parametric card means are not lower than the corresponding engine 0.1.3 card means.
+
+The utility-scale in-session mean absolute error is 0.009013. The utility-scale zero-telemetry mean is 0.090358, which is higher than the engine 0.1.4 zero-telemetry mean. Cepheus contributes 36 replayed requests. Aspen-M3 contributes four CHSH settings. Kingston contributes 360 receipts from Zenodo record 19712079, split into 180 three-scale curves and 180 single-scale curves.
+
+Accounts are created at `https://znepro.com/login`. API keys are created at `https://znepro.com/dashboard`.
+
 ## ibm-fez-utility-100q-v1
 
 This is the ZNEPro team's utility-scale evaluation on IBM Fez (156Q Heron r2), engine 0.1.4.

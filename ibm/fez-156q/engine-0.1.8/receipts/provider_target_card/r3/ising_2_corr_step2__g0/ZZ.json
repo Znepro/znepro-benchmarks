@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "ising_2_corr_step2",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/ising_2_corr_step2__g0/ZZ",
+  "mitigated_expectation": -0.6765201422987861,
+  "observable": "ZZ",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.6660275445545042,
+  "raw_hardware_expectation": -0.5893823745368235,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "ZZ",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.5893823745368235
+}

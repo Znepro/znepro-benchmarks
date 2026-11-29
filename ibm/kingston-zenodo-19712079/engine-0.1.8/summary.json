@@ -1,0 +1,19 @@
+{
+  "backend": "ibm_kingston",
+  "calibration_applied": false,
+  "doi": "10.5281/zenodo.19712079",
+  "engine_version": "0.1.8",
+  "protocols": {
+    "single_scale": {
+      "mean_abs_error": 0.5431907703893626,
+      "median_abs_error": 0.48502915954380893,
+      "receipts": 180
+    },
+    "three_scale": {
+      "mean_abs_error": 0.6082637282374511,
+      "median_abs_error": 0.6865,
+      "receipts": 180
+    }
+  },
+  "receipts": 360
+}

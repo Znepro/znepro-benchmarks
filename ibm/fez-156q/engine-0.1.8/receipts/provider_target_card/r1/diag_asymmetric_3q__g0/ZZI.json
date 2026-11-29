@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "diag_asymmetric_3q",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/diag_asymmetric_3q__g0/ZZI",
+  "mitigated_expectation": 0.4895403584043989,
+  "observable": "ZZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.4819475306547989,
+  "raw_hardware_expectation": 0.4435927975001281,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "ZZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.4435927975001281
+}

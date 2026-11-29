@@ -1,0 +1,20 @@
+{
+  "arm": "in_session_card",
+  "calibration_applied": true,
+  "case_id": "50_clifford_ising_trotter_d6",
+  "circuit": "clifford_ising_trotter_d6",
+  "engine_version": "0.1.8",
+  "local_id": "r3/50_clifford_ising_trotter_d6/ZZZZ",
+  "mitigated_expectation": 0.9326903359055013,
+  "observable": "ZZZZ",
+  "prior_engine": "0.1.4",
+  "prior_mitigated_expectation": 0.678590719963379,
+  "raw_hardware_expectation": 0.6755707284110974,
+  "reference": 1.0,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "ZZIZZIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.6755707284110974,
+  "width": 50
+}

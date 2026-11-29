@@ -1,8 +1,14 @@
 # ZNEPro benchmarks
 
-Public hardware studies from the ZNEPro team. Each study is self-contained and can be rebuilt offline. The three studies below record 985,296 QPU shots on IBM Heron r2 and Rigetti Cepheus-1-108Q.
+Public hardware studies from the ZNEPro team. Each study is self-contained and can be rebuilt offline. The processor executions archived here record 985,296 shots on IBM Heron r2 and Rigetti Cepheus-1-108Q. Engine 0.1.8 replays those stored histograms, and the Kingston curves from Zenodo record 19712079, without submitting new processor tasks.
 
 ## Studies
+
+- [IBM Fez 156Q, engine 0.1.8](ibm/fez-156q/engine-0.1.8/README.md). Replay of the 1,332 Heron receipts. On 25 pre-registered cases, `qaoa_maxcut` mean absolute error is 0.033372 in-session, 0.050780 with the provider card, and 0.044447 without a card. `parametric_circuits` in-session is 0.010781. The 25-case zero-telemetry mean is 0.054999, against 0.061687 for engine 0.1.3. Some card families remain above their engine 0.1.3 means.
+- [IBM Fez utility scale, engine 0.1.8](ibm/fez-156q-utility-100q/engine-0.1.8/README.md). Replay of the 243 utility-scale receipts. In-session mean absolute error is 0.009013. The zero-telemetry mean is 0.090358, above the engine 0.1.4 zero-telemetry mean.
+- [IBM Kingston, engine 0.1.8](ibm/kingston-zenodo-19712079/engine-0.1.8/README.md). 360 completed receipts for the Zenodo `ibm_kingston` curves: 180 three-scale and 180 single-scale. Mean absolute errors are 0.608264 and 0.543191. Calibration was not applied.
+- [Rigetti Cepheus-1-108Q, engine 0.1.8](rigetti/cepheus-1-108q/engine-0.1.8/README.md). Replay of 36 stored Cepheus requests. It does not replace the 30-case engine 0.1.3 study.
+- [Rigetti Aspen-M3, engine 0.1.8](rigetti/aspen-m3/engine-0.1.8/README.md). Four stored CHSH settings, replayed without a calibration card.
 
 - [IBM Fez utility scale, 50Q to 100Q, engine 0.1.4](ibm/fez-156q-utility-100q/engine-0.1.4/README.md). Three rounds, nine native circuits, 27 stabilizer observables, 135,168 shots, and 243 receipts. Every arm is better than raw in all three rounds for 27 of 27 observables. `in_session_card` is strictly lower than `m3_in_session` on 76 of 81 case-rounds, and `provider_target_card` on 65 of 81.
 - [IBM Fez 156Q Heron r2, engine 0.1.3](ibm/fez-156q/engine-0.1.3/README.md). Three rounds on Fez, 162 benchmark tasks plus 6 readout calibration tasks, 688,128 shots, and 1,332 receipts. The main denominator is 25 pre-registered cases. `in_session_card` is better than raw in all three rounds for 19 of 25 and has a lower three-round mean for 22 of 25. `single_run_zero_telemetry` is 19 of 25 and 20 of 25. `provider_target_card` is 16 of 25 and 18 of 25.

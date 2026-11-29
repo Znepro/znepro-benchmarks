@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "param_hea_2_a",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/param_hea_2_a__g0/ZI",
+  "mitigated_expectation": 1.0,
+  "observable": "ZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 1.0,
+  "raw_hardware_expectation": 1.0093360995850622,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "ZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": 1.0093360995850622
+}

@@ -1,0 +1,18 @@
+{
+  "arm": "provider_target_card",
+  "calibration_applied": true,
+  "case_id": "maxcut_path6_angles_b",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r1/maxcut_path6_angles_b__g0/IIZZII",
+  "mitigated_expectation": -0.5152392179018902,
+  "observable": "IIZZII",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.48815613423998583,
+  "raw_hardware_expectation": -0.4703111047974673,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "IIZZII",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.4703111047974673
+}

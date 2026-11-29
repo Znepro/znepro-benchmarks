@@ -1,0 +1,15 @@
+{
+  "calibration_applied": false,
+  "case_id": "aspen_m3_chsh_diqrng",
+  "device": "Aspen-M3",
+  "engine_version": "0.1.8",
+  "local_id": "aspen_m3_chsh_diqrng__a1b0",
+  "mitigated_expectation": 0.5638998926460767,
+  "observable": "ZZ",
+  "prior_engine": "0.1.1",
+  "prior_mitigated_expectation": 0.624287920167932,
+  "raw_hardware_expectation": 0.56052,
+  "status": "COMPLETED",
+  "total_shots": 100000,
+  "unmitigated_expectation": 0.56052
+}

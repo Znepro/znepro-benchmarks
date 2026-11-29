@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "h2_sto3g_trial_05",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/h2_sto3g_trial_05__g0/ZIZI",
+  "mitigated_expectation": 0.9199662405083274,
+  "observable": "ZIZI",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": 0.9032152215433297,
+  "raw_hardware_expectation": 0.9013671875,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "ZIZI",
+  "total_shots": 4096,
+  "unmitigated_expectation": 0.9013671875
+}

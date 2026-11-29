@@ -1,0 +1,15 @@
+{
+  "calibration_applied": false,
+  "case_id": "cepheus_braket_noise_rx_cz_3q",
+  "device": "Cepheus-1-108Q",
+  "engine_version": "0.1.8",
+  "local_id": "cepheus_braket_noise_rx_cz_3q__braket_msb__uncalibrated__Z0Z1Z2",
+  "mitigated_expectation": -0.4951094719441914,
+  "observable": "ZZZ",
+  "prior_engine": "0.1.1",
+  "prior_mitigated_expectation": -0.5463838072463139,
+  "raw_hardware_expectation": -0.4876,
+  "status": "COMPLETED",
+  "total_shots": 10000,
+  "unmitigated_expectation": -0.4876
+}

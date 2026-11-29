@@ -1,0 +1,18 @@
+{
+  "arm": "single_run_zero_telemetry",
+  "calibration_applied": false,
+  "case_id": "maxcut_cycle8_angles_b",
+  "engine_version": "0.1.8",
+  "group_id": "g0",
+  "local_id": "r3/maxcut_cycle8_angles_b__g0/IIZZIIII",
+  "mitigated_expectation": -0.6384718740947198,
+  "observable": "IIZZIIII",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.642874260962776,
+  "raw_hardware_expectation": -0.61572265625,
+  "round": 3,
+  "status": "COMPLETED",
+  "target_observable": "IIZZIIII",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.61572265625
+}

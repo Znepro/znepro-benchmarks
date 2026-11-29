@@ -1,0 +1,18 @@
+{
+  "arm": "in_session_card",
+  "calibration_applied": true,
+  "case_id": "h2_sto3g_trial_04",
+  "engine_version": "0.1.8",
+  "group_id": "g4",
+  "local_id": "r1/h2_sto3g_trial_04__g4/YYYY",
+  "mitigated_expectation": -0.04373854121697589,
+  "observable": "YYYY",
+  "prior_engine": "0.1.3",
+  "prior_mitigated_expectation": -0.04491127801688214,
+  "raw_hardware_expectation": -0.04373854121697589,
+  "round": 1,
+  "status": "COMPLETED",
+  "target_observable": "YYYY",
+  "total_shots": 4096,
+  "unmitigated_expectation": -0.04373854121697589
+}
