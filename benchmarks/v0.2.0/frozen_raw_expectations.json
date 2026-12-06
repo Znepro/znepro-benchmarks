@@ -1,0 +1,227 @@
+{
+  "schema": "znepro.v020.frozen_canonical_inputs.v1",
+  "counts_file": "frozen_raw_counts.jsonl",
+  "sha256": "01701b8b7b5452ddcbcb1ae1ac9ec3702405ad966fc5af90288a612fa3b2c99d",
+  "records": [
+    {
+      "label": "drift35_ibm_fez",
+      "job_id": "task-3ff76e32-ee7e-4cee-a8e6-592cf9d3bcc9",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9501,
+      "ideal": 0.9999999999999998,
+      "raw_expectation": 0.90380859375,
+      "counts_sha256": "244900035705e6a23d17a40b239b4abf167dca40e6c533ad82cb545606b14d7f"
+    },
+    {
+      "label": "chem_h2_Cepheus-1-108Q_weighted",
+      "job_id": "task-6dab27cc-780f-4ef2-9e0a-8c3358153549",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9313,
+      "ideal": 0.5499999999999999,
+      "raw_expectation": 0.543701171875,
+      "counts_sha256": "fed4736305bcde0a93554cacfeff8f3c4ac7bb5b5527f644e5356e156559904e"
+    },
+    {
+      "label": "chem_h2_ibm_fez_weighted",
+      "job_id": "task-9837b615-a5cf-4474-afe1-1ccf2be027ff",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9310,
+      "ideal": 0.5499999999999999,
+      "raw_expectation": 0.55712890625,
+      "counts_sha256": "f1f81e5ff74b182ae6ce0d564eb65551db4531978e3e8bbabd31c0f5a92bce4f"
+    },
+    {
+      "label": "chem_tfim_ibm_kingston_weighted",
+      "job_id": "task-4ea0c95f-d84e-40c3-a107-8d780dc21ad1",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9311,
+      "ideal": 0.5499999999999995,
+      "raw_expectation": 0.550537109375,
+      "counts_sha256": "a27d89c1c2cd41b694e7c7805617e2f6c59b6d77de554a9f8cc0e9436fa6c1e9"
+    },
+    {
+      "label": "chem_lih_quera_neutral_atom_weighted",
+      "job_id": "task-cbfa745e-b431-4094-9fce-7b66938a5b81",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9312,
+      "ideal": 0.6200000000000003,
+      "raw_expectation": 0.61865234375,
+      "counts_sha256": "10caad0101b96dd3b9ac887baf3b9422adc4cc7335a210186bebc6d2986fd0c8"
+    },
+    {
+      "label": "ecr127_d1_off",
+      "job_id": "task-1d203340-3826-4ece-9d68-e5c08b08148e",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9201,
+      "ideal": -1.0,
+      "raw_expectation": -0.93310546875,
+      "counts_sha256": "15c371eabef27f3246335b92e92e2fd019b768a06df0cbc5b0f489d21d4467aa"
+    },
+    {
+      "label": "ecr127_d1_on",
+      "job_id": "task-98d15aeb-9867-47e0-a395-049e20eb6e36",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9201,
+      "ideal": -1.0,
+      "raw_expectation": -0.93310546875,
+      "counts_sha256": "15c371eabef27f3246335b92e92e2fd019b768a06df0cbc5b0f489d21d4467aa"
+    },
+    {
+      "label": "partial60_8192_ibm_fez",
+      "job_id": "task-f9afd107-4aaa-48a8-a202-3d6d96f0f407",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9402,
+      "ideal": 0.5999999999999999,
+      "raw_expectation": 0.597412109375,
+      "counts_sha256": "43a08cc537c67098d1c2a409596473344cea1aea2030137bbdc403a5e21efdc7"
+    },
+    {
+      "label": "w6_8192_ibm_kingston",
+      "job_id": "task-8376af57-4631-4917-be17-67728f202c1a",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9401,
+      "ideal": 0.6666666666666669,
+      "raw_expectation": 0.644775390625,
+      "counts_sha256": "fe7a1da59c2ec6ff070b9b0ba3195c16d2c1b335c36f05c03b0fb8f6da90c6d1"
+    },
+    {
+      "label": "ghz_Aspen-M-3",
+      "job_id": "task-b4f0d433-4928-4265-9099-73e1ade5e491",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9709,
+      "ideal": 0.9999999999999998,
+      "raw_expectation": 0.711181640625,
+      "counts_sha256": "5ceea0bacc27944d7f732ea72de97f01599cae72133a5ece23010fbc7fc5c5ab"
+    },
+    {
+      "label": "ghz_Cepheus-1-108Q",
+      "job_id": "task-c77c4b88-3b73-405a-96bb-8d61d8ff3696",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9709,
+      "ideal": 0.9999999999999998,
+      "raw_expectation": 0.791748046875,
+      "counts_sha256": "057d8673baf320fe8dc27dbd9692574dcee13e0b6b6184a5609538b2732e05f6"
+    },
+    {
+      "label": "ghz_quera_neutral_atom",
+      "job_id": "task-b69c32b5-72ce-4568-8382-54fda35f91de",
+      "simulator_oracle": "qiskit_aer",
+      "shots": 8192,
+      "seed": 9711,
+      "ideal": 0.9999999999999998,
+      "raw_expectation": 0.9365234375,
+      "counts_sha256": "b3e66f0dca3b7cd39498f6749476cb54fe1603e014d3eff60088132baba487fb"
+    },
+    {
+      "label": "null_ibm_fez",
+      "job_id": "task-07882eea-0ac4-463e-b2a3-3c39db20fbf9",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9601,
+      "ideal": 0.0,
+      "raw_expectation": -0.008544921875,
+      "counts_sha256": "9a26340ea1e515406051a3e86a4643aa8bde66383b147826541f8de18086fa62"
+    },
+    {
+      "label": "null_quera_neutral_atom",
+      "job_id": "task-ace81267-05b5-4fba-be32-f41530b204a3",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9601,
+      "ideal": 0.0,
+      "raw_expectation": -0.00732421875,
+      "counts_sha256": "cb00c33b6d9916329cc5ac78dde71b256224194e5de42e7f2295c1e0d4c37157"
+    },
+    {
+      "label": "kick_d4_n50_ibm_fez",
+      "job_id": "task-524fcad7-e1c4-4bac-8083-156cded4323b",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9154,
+      "ideal": 1.0,
+      "raw_expectation": 0.966064453125,
+      "counts_sha256": "b19c458e6d46ec911f76de16138dca85805d91e715d903cef214b65e272ae169"
+    },
+    {
+      "label": "kick_d8_n80_ibm_fez",
+      "job_id": "task-d4c5c30e-6091-44aa-9708-e30a1fd4e37d",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9188,
+      "ideal": 1.0,
+      "raw_expectation": 0.961181640625,
+      "counts_sha256": "8a16940e351585e0508652aa7ed0e856eb9b2dc87fe9478c972c334aa1093f2c"
+    },
+    {
+      "label": "kick_d12_n100_ibm_kingston",
+      "job_id": "task-6581f428-4a56-4def-b7d7-7fe606e5ff71",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9212,
+      "ideal": 1.0,
+      "raw_expectation": 0.947021484375,
+      "counts_sha256": "0b0b32e195f0d2bd569472ba9f8c2eec4f17594e210d42b74b8e1f5b0da9e053"
+    },
+    {
+      "label": "kick_d16_n127_ibm_kingston",
+      "job_id": "task-43634046-0d8e-4456-8bd6-324944ddbf96",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9243,
+      "ideal": 1.0,
+      "raw_expectation": 0.92578125,
+      "counts_sha256": "917662f1046f8047665b4c508134c1edd70d7f34779e7a0a62f76793a95e98a8"
+    },
+    {
+      "label": "kick_d12_n100_quera_neutral_atom",
+      "job_id": "task-6de7c232-eaba-4d62-a9a0-daaa43a4da61",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9212,
+      "ideal": 1.0,
+      "raw_expectation": 0.93212890625,
+      "counts_sha256": "7cf1e70b520a1c720d7a1496a9ca853bc81e0a3018b9f9bda3367dff77a4b106"
+    },
+    {
+      "label": "kick_d16_n127_quera_neutral_atom",
+      "job_id": "task-e950e0b8-c271-40f1-bb23-76fd66668443",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9243,
+      "ideal": 1.0,
+      "raw_expectation": 0.9033203125,
+      "counts_sha256": "a85fadf7a23d0b34abd5ed0eaaefe63125e26e4ec36ed00f8a45567b8a1f7892"
+    },
+    {
+      "label": "kick_d4_n50_quera_neutral_atom",
+      "job_id": "task-02bd1ada-86c8-4f46-ab5a-2f5bde82047c",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9154,
+      "ideal": 1.0,
+      "raw_expectation": 0.9736328125,
+      "counts_sha256": "a11380160af232a2614fa353158549dd358bef80b942ae3a10d61a4d0225b77b"
+    },
+    {
+      "label": "kick_d8_n80_quera_neutral_atom",
+      "job_id": "task-13f725a4-7e44-478f-842e-1f0ac9885467",
+      "simulator_oracle": "stim",
+      "shots": 8192,
+      "seed": 9188,
+      "ideal": 1.0,
+      "raw_expectation": 0.950439453125,
+      "counts_sha256": "43bd72639876f93e798aa0d7eadc466f6ea6bd820ff80993c5af11a0e3b12165"
+    }
+  ]
+}

@@ -1,18 +1,35 @@
 #!/usr/bin/env python3
 """Check the engine 0.2.0 public benchmark receipts.
 
-The published depolarizing channel is resampled with Qiskit Aer and Stim.
+``--mode frozen`` (the default) is the bit-exact check. It recomputes each
+published-channel ideal and raw expectation from the stored histogram in
+``frozen_raw_counts.jsonl`` and compares that value with the receipt. The same
+input therefore gives the same result on every CPU. A fresh Stim or Aer draw
+is not part of that claim: those samplers are not bit-stable across
+architectures.
+
+``--mode resample`` does not read ``frozen_raw_counts.jsonl``. It builds the
+circuit again and draws shots with Qiskit Aer or Stim at the receipt seed.
+On the machine that regenerated the frozen file, that draw can match the
+stored histogram exactly. On another CPU the same seed can move by a fraction
+of a standard error. A raw expectation passes when it lies within 3.5
+standard errors of the receipt value. The standard error is
+``sqrt((1 - raw^2) / shots)`` for a mean of ±1 outcomes. The noiseless ideal
+stays exact.
+
 Weighted energies are recomputed with ``znepro.MitigationResult``. Archived
 device-class receipts are checked arithmetically: their histograms were drawn
 from a channel that is not in this file.
 
-Requires ``znepro>=1.1.0``, ``qiskit-aer``, and ``stim``. The histograms in
-this bundle were reproduced with qiskit 2.6.2, qiskit-aer 0.18.2, and stim 1.16.0.
+Requires ``znepro>=1.1.0``. Resampling also requires ``qiskit-aer`` and
+``stim``. The frozen histograms were regenerated on macOS arm64 with
+qiskit 2.6.2, qiskit-aer 0.18.2, and stim 1.16.0, and they match the receipts.
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import random
@@ -22,6 +39,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_RECEIPTS = ROOT / "benchmarks" / "v0.2.0" / "v020_public_receipts.jsonl"
+FROZEN_EXPECTATIONS = ROOT / "benchmarks" / "v0.2.0" / "frozen_raw_expectations.json"
+FROZEN_SCHEMA = "znepro.v020.frozen_canonical_inputs.v1"
+PUBLISHED_CHANNEL = "published_depolarizing_v1"
 
 # Published benchmark channel. These rates are not a vendor calibration dump.
 NOISE = {
@@ -391,45 +411,145 @@ def check_energy(row: dict) -> None:
         fail(label, "weighted energy does not match compute_weighted_energy")
 
 
+def published_channel(row: dict) -> bool:
+    return bool(row.get("reproducible")) and row.get("noise_model") == PUBLISHED_CHANNEL
+
+
+def shot_sigma(expectation: float, shots: int) -> float:
+    """Standard error of a mean of ±1 outcomes at this shot count."""
+    variance = max(0.0, 1.0 - float(expectation) * float(expectation))
+    return math.sqrt(variance / int(shots))
+
+
+def counts_sha256(counts: dict) -> str:
+    encoded = json.dumps(counts, sort_keys=True, separators=(",", ":")).encode()
+    return hashlib.sha256(encoded).hexdigest()
+
+
+def load_frozen(path: Path) -> tuple[dict[str, dict], dict[str, dict]]:
+    document = json.loads(path.read_text(encoding="utf-8"))
+    if document.get("schema") != FROZEN_SCHEMA:
+        fail("frozen", "canonical input schema does not match")
+    records = document.get("records")
+    if not isinstance(records, list):
+        fail("frozen", "canonical records are missing")
+    payload = json.dumps(records, sort_keys=True, separators=(",", ":")).encode()
+    digest = hashlib.sha256(payload).hexdigest()
+    if digest != document.get("sha256"):
+        fail("frozen", "canonical expectation hash does not match")
+    counts_path = path.parent / str(document.get("counts_file") or "")
+    by_counts: dict[str, dict] = {}
+    if not counts_path.is_file():
+        fail("frozen", "canonical raw counts file is missing")
+    for line in counts_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        item = json.loads(line)
+        by_counts[str(item["label"])] = item["counts"]
+    indexed: dict[str, dict] = {}
+    for record in records:
+        label = str(record["label"])
+        if label in indexed:
+            fail("frozen", f"duplicate canonical label {label}")
+        indexed[label] = record
+    return indexed, by_counts
+
+
+def check_frozen(row: dict, record: dict, counts: dict) -> None:
+    label = row["label"]
+    for key in ("job_id", "simulator_oracle"):
+        if record.get(key) != row.get(key):
+            fail(label, f"frozen {key} does not match the receipt")
+    if int(record["shots"]) != int(row["shots"]) or int(record["seed"]) != int(row["seed"]):
+        fail(label, "frozen shots or seed do not match the receipt")
+    if abs(float(record["ideal"]) - float(row["ideal"])) > 1e-12:
+        fail(label, "frozen ideal does not match the receipt")
+    if abs(float(record["raw_expectation"]) - float(row["raw_expectation"])) > 1e-12:
+        fail(label, "frozen raw expectation does not match the receipt")
+    if not isinstance(counts, dict):
+        fail(label, "frozen raw counts are missing")
+    if counts_sha256(counts) != record.get("counts_sha256"):
+        fail(label, "frozen raw counts hash does not match")
+    if sum(int(value) for value in counts.values()) != int(row["shots"]):
+        fail(label, "frozen raw counts do not sum to the receipt shots")
+    raw = z_expectation({str(key): int(value) for key, value in counts.items()}, row["observable"])
+    if abs(raw - float(row["raw_expectation"])) > 1e-12:
+        fail(label, f"frozen histogram expectation {raw} differs from {row['raw_expectation']}")
+
+
 def check_resample(row: dict) -> None:
-    if row.get("noise_model") != "published_depolarizing_v1" or not row.get("reproducible"):
+    if not published_channel(row):
         return
     print(f"resample {row['label']}", flush=True)
     qasm, observable = rebuild(row)
     if observable != row["observable"]:
         fail(row["label"], f"rebuilt observable {observable} differs from {row['observable']}")
     noise = scale_noise(NOISE[row["device_profile"]], float(row["noise_scale"]))
-    sample = stim_sample if row["simulator_oracle"] == "stim" else aer_sample
+    oracle = row["simulator_oracle"]
+    sample = stim_sample if oracle == "stim" else aer_sample
     ideal, counts = sample(qasm, observable, noise, int(row["shots"]), int(row["seed"]))
     if abs(ideal - float(row["ideal"])) > 1e-9:
         fail(row["label"], f"resampled ideal {ideal} differs from {row['ideal']}")
+    published = float(row["raw_expectation"])
     raw = z_expectation(counts, observable)
-    if abs(raw - float(row["raw_expectation"])) > 1e-9:
-        fail(row["label"], f"resampled raw {raw} differs from {row['raw_expectation']}")
+    tolerance = 3.5 * shot_sigma(published, int(row["shots"]))
+    delta = abs(raw - published)
+    if delta > tolerance:
+        fail(
+            row["label"],
+            f"resampled raw {raw} differs from {published} by {delta}, above 3.5 sigma ({tolerance})",
+        )
+    print(
+        f"  PASS {row['label']} oracle={oracle} drawn_shots={sum(counts.values())} "
+        f"draw_sha256={counts_sha256(counts)} delta={delta:.6g} tolerance={tolerance:.6g}",
+        flush=True,
+    )
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Verify the engine 0.2.0 public receipts")
     parser.add_argument("--receipts", type=Path, default=DEFAULT_RECEIPTS)
-    parser.add_argument("--arithmetic-only", action="store_true", help="Skip histogram resampling")
+    parser.add_argument(
+        "--mode",
+        choices=("frozen", "resample"),
+        default="frozen",
+        help="frozen checks stored histograms; resample draws new shots within 3.5 sigma",
+    )
+    parser.add_argument("--arithmetic-only", action="store_true", help="Skip frozen inputs and histogram resampling")
     args = parser.parse_args()
     rows = load_rows(args.receipts)
     if not rows:
         raise SystemExit("no receipts")
     seen = set()
+    published = []
     for row in rows:
         if row["job_id"] in seen:
             fail(row["label"], "duplicate job id")
         seen.add(row["job_id"])
         check_arithmetic(row)
-        if not args.arithmetic_only:
+        if published_channel(row):
+            published.append(row)
+    if len(published) != 22:
+        fail("published", f"expected 22 published-channel receipts, found {len(published)}")
+    mode = "arithmetic" if args.arithmetic_only else args.mode
+    if mode == "frozen":
+        indexed, by_counts = load_frozen(FROZEN_EXPECTATIONS)
+        if set(indexed) != {row["label"] for row in published}:
+            fail("frozen", "canonical labels do not match the 22 published receipts")
+        for row in published:
+            check_frozen(row, indexed[row["label"]], by_counts[row["label"]])
+            print(f"  PASS {row['label']}", flush=True)
+    elif mode == "resample":
+        for row in published:
             check_resample(row)
+    if mode in {"frozen", "resample"}:
+        print(f"published_channel 22/22 PASS mode={mode}")
     mitigated = [abs(float(row["mitigated_expectation"])) for row in rows]
     seconds = sorted(float(row["seconds"]) for row in rows)
     middle = len(seconds) // 2
     median = seconds[middle] if len(seconds) % 2 else (seconds[middle - 1] + seconds[middle]) / 2
     print(
-        f"ok receipts={len(rows)} physicality_violations=0 "
+        f"ok mode={mode} receipts={len(rows)} physicality_violations=0 "
         f"max_abs_mitigated={max(mitigated):.6f} median_seconds={median:.3f} "
         f"shot_overhead=1"
     )
