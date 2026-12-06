@@ -9,14 +9,14 @@ python scripts/verify_v020_benchmarks.py --mode frozen
 python scripts/verify_v020_benchmarks.py --mode resample
 ```
 
-`--mode frozen` is the default. It is the bit-exact check: the same stored histogram produces the receipt's ideal and raw expectation on every CPU. That is engine output on one frozen input, not a claim that Stim's sampler matches across ARM64 and x86_64. `--mode resample` draws new Aer and Stim shots and passes when the raw expectation is within 3.5 standard errors of the frozen value. `--arithmetic-only` skips both and still checks physicality, absolute errors, and `MitigationResult.compute_weighted_energy`. Frozen mode needs public `znepro>=1.1.0`. Resampling also needs `qiskit-aer` and `stim`. The stored histograms match qiskit 2.6.2, qiskit-aer 0.18.2, and stim 1.16.0.
+`--mode frozen` is the default. It re-reads each stored histogram in `frozen_raw_counts.jsonl` and checks that this histogram's ideal and raw expectation match the receipt, bit for bit, on every CPU. That is engine output on one frozen input. It does not draw new shots, and it is not a claim that Stim's or Aer's sampler matches across ARM64 and x86_64. `--mode resample` does not read `frozen_raw_counts.jsonl`. It builds the circuit again and draws fresh shots with Qiskit Aer or Stim at the receipt seed. The raw expectation passes when it is within 3.5 standard errors of the receipt's published raw expectation. On the macOS arm64 machine that regenerated the stored histograms, that fresh draw can match exactly. On x86_64 the same seed can move by a small non-zero amount and still pass. `--arithmetic-only` skips both the frozen re-read and the fresh draw, and still checks physicality, absolute errors, and `MitigationResult.compute_weighted_energy`. Frozen mode needs public `znepro>=1.1.0`. The fresh draw also needs `qiskit-aer` and `stim`. The stored histograms were regenerated on macOS arm64 with qiskit 2.6.2, qiskit-aer 0.18.2, and stim 1.16.0, matching the receipts. Those version pins are not a bit-exact sampler claim on x86_64.
 
 ## Provenance
 
-| Slice | Receipts | Client | Noise | What the verifier resamples |
-| --- | ---: | --- | --- | --- |
-| Published channel | 22 | znepro 1.1.0 | `published_depolarizing_v1` in the verifier | Frozen ideal and raw expectation, bit for bit on the stored histogram |
-| Archived device class | 18 | znepro 1.0.5 | Device-class channel, not republished | Arithmetic only |
+| Slice | Receipts | Client | Noise | What `--mode frozen` checks | What `--mode resample` draws |
+| --- | ---: | --- | --- | --- | --- |
+| Published channel | 22 | znepro 1.1.0 | `published_depolarizing_v1` in the verifier | Re-reads the stored histogram. Ideal and raw expectation match the receipt bit for bit. No new shots. | Fresh Aer or Stim shots at the receipt seed. Does not read the stored histogram. Raw expectation within 3.5 standard errors of the receipt. |
+| Archived device class | 18 | znepro 1.0.5 | Device-class channel, not republished | Arithmetic only. No stored histogram. | Arithmetic only. No fresh draw. |
 
 Both slices report `engine_version` `0.2.0`. The 1.0.5 rows were submitted before the 1.1.0 client freeze, so they are not relabeled. `ibm_fez` and `ibm_kingston` registers are 156 qubits. `ibm_kyiv` is a 127-qubit Eagle-style `ecr` profile. `quera_neutral_atom` is a 256-qubit device-class profile. Cepheus-1-108Q (108) and Aspen-M-3 (80) are separate dossiers. None of these published rates are a dump of stored vendor telemetry.
 

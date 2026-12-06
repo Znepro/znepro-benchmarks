@@ -513,9 +513,9 @@ def main() -> None:
         "--mode",
         choices=("frozen", "resample"),
         default="frozen",
-        help="frozen checks stored histograms; resample draws new shots within 3.5 sigma",
+        help="frozen re-reads stored histograms; resample draws fresh Aer or Stim shots within 3.5 sigma of the receipt raw expectation",
     )
-    parser.add_argument("--arithmetic-only", action="store_true", help="Skip frozen inputs and histogram resampling")
+    parser.add_argument("--arithmetic-only", action="store_true", help="Skip the frozen histogram re-read and the fresh Aer/Stim draw")
     args = parser.parse_args()
     rows = load_rows(args.receipts)
     if not rows:
