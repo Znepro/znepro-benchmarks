@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "ZNEPro hardware error-mitigation benchmarks"
+authors:
+  - name: "ZNEPro"
+    website: "https://www.znepro.com"
+date-released: 2026-12-16
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository: "https://github.com/Znepro/znepro-benchmarks"
+url: "https://www.znepro.com/docs"
+keywords:
+  - quantum error mitigation
+  - zero-noise extrapolation
+  - benchmarking
