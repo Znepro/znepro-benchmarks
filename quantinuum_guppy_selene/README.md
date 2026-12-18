@@ -1,6 +1,10 @@
 # Quantinuum Guppy 1.3 and Selene 0.3.8 — ZNEPro 1.2.0 validation
 
-Public, offline-capable benchmarks for Production Engine `0.2.0`. Every script imports only `znepro[guppy]==1.2.0` (`guppylang` 1.3 and `selene-sim` 0.3.8). Circuits are ordinary Guppy. Tickets use `mitigate_selene_run`. Billing quotes use `estimate_ems`. The Steane decoder is `znepro.qec`.
+Simulator: Quantinuum Selene (depolarizing noise, 2-qubit rate 1.2e-2).
+
+Scripts are pinned to znepro 1.2.0 as originally recorded; receipts are Engine 0.2.0 (current SDK on PyPI is 1.4.5).
+
+Public, offline-capable benchmarks for Production Engine `0.2.0`. Every script imports only `znepro[guppy]==1.2.0` (`guppylang` 1.3 and `selene-sim` 0.3.8). That pin is the archived script reproduction pin. Circuits are ordinary Guppy. Tickets use `mitigate_selene_run`. Billing quotes in these scripts use the `estimate_ems` from that pin. The Steane decoder is `znepro.qec`.
 
 The numbers below are the Engine `0.2.0` receipts already collected at 8,000 shots (Steane targets used the survivor counts in Table 2). `results/engine_0_2_0_reference_results.json` is the same record in machine-readable form. A local `--dry-run` compiles the same circuits and samples Selene. Suites 1–4 use 16 shots. Suite 5 uses 256 shots when `--shots` is omitted, so the Steane filter keeps logical bitstrings at depths 2 through 6. Pass `--shots` to override every suite, including the pytest run at 4 shots. The dry-run does not reproduce the published 8,000-shot table and it does not open a network ticket.
 
@@ -11,7 +15,7 @@ pip install "znepro[guppy]==1.2.0"
 python run_all.py --dry-run
 ```
 
-`run_all.py` stays on `--dry-run` whenever `ZNEPRO_API_KEY` is unset. That path compiles real Guppy programs, samples Selene Quest, evaluates the raw expectation and the classical 3-scale gate-fold, checks `estimate_ems(8000, 10) == 8100`, and calls `mitigate_selene_run(..., dry_run=True)`. No request leaves the process.
+`run_all.py` stays on `--dry-run` whenever `ZNEPRO_API_KEY` is unset. That path compiles real Guppy programs, samples Selene Quest, evaluates the raw expectation and the classical 3-scale gate-fold, checks the archived pin `estimate_ems(8000, 10) == 8100`, and calls `mitigate_selene_run(..., dry_run=True)`. No request leaves the process. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS.
 
 ```bash
 python run_all.py --live
@@ -33,7 +37,7 @@ Individual scripts accept the same `--dry-run`, `--live`, and `--shots` flags.
 
 Selene is Quest with classical Guppy optimization. Bit order on every ticket is `q0_left`. `hardware_backend` and `backend_name` are `quantinuum`.
 
-`estimate_ems(shots, n_observables)` returns `max(shots, 2000) + 100` for one histogram ticket. Extra commuting observables on that same ticket do not add another 100, which is why `estimate_ems(8000, 10) == 8100`.
+Under the pinned `znepro` 1.2.0 scripts, `estimate_ems(shots, n_observables)` returned `max(shots, 2000) + 100` for one histogram ticket. Extra commuting observables on that same ticket did not add another 100, which is why those scripts check `estimate_ems(8000, 10) == 8100`. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS.
 
 ## Table 1 — Depth sweep against classical 3-scale gate-folding ZNE
 
@@ -50,7 +54,7 @@ Overall mean absolute error against the ideal: **0.198 raw**, **0.144 linear 3-s
 
 At L=8 the cells are raw E(λ=1) = **0.3205**, folded E(λ=3) = **0.0955**, folded E(λ=5) = 0.038750, linear OLS intercept on scales {1, 3, 5} = **0.3629**, exponential intercept = 0.019608, and ZNEPro (λ=1) = **0.6072** against ideal **0.5940**. E(λ=3) = 0.0955 and the linear intercept 0.3629 are different columns. `02_depth_sweep_vs_3scale_zne.py` recomputes both intercepts from the folded samples and checks them against this table and the JSON.
 
-Quantinuum HQC for one λ=1 circuit versus three folded scales totals 8,564 versus 72,348, a **8.45×** saving (ratio 8.4479). Each λ=1 ticket billed 8,100 EMS.
+Quantinuum HQC for one λ=1 circuit versus three folded scales totals 8,564 versus 72,348, a **8.45×** saving (ratio 8.4479). Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS.
 
 An earlier 16,000-shot utility point on the same observable (`task-5f02a081-7a42-44c5-ab30-8d50894702bf`, 16,100 EMS) reduced the absolute error by **80.45%**: raw **0.3583** to ZNEPro **0.5769**, ideal **0.6301**.
 
@@ -82,7 +86,7 @@ An earlier depth-4 logical ticket, `task-acc75c6e-2ebc-4f88-995c-f4e74a606e67`, 
 
 ### Four-regime sweep
 
-Same 12-qubit TFIM at depth 6, observable `Z5 Z6`, ideal 0.630093, 8,000 shots, 8,100 EMS each. Mitigated values stayed inside `[-1, 1]`.
+Same 12-qubit TFIM at depth 6, observable `Z5 Z6`, ideal 0.630093, 8,000 shots. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS. Mitigated values stayed inside `[-1, 1]`.
 
 | Regime | Two-qubit | Measurement | Raw | ZNEPro | Receipt |
 | --- | --- | --- | --- | --- | --- |
@@ -97,7 +101,7 @@ On the strong regime the absolute error falls from 0.274093 to 0.050963 (81.41%)
 
 Bond length 0.735 Å. The 15 Pauli coefficients are constants in `03_h2_jordan_wigner_energy.py` (identity, ten Z strings, and four double-excitation strings). The script diagonalizes the published 2×2 block itself and refuses to continue unless the prepared state matches the published FCI energy `-1.136846575472` Ha. There is no chemistry-package import.
 
-Five measurement bases, 8,000 shots each. The ten Z terms share one histogram, and that ticket billed **8,100 EMS**, matching `estimate_ems(8000, 10)`.
+Five measurement bases, 8,000 shots each. The ten Z terms share one histogram. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS. The pinned scripts still check `estimate_ems(8000, 10)`.
 
 | Quantity | Hartree | Error |
 | --- | --- | --- |
@@ -105,13 +109,13 @@ Five measurement bases, 8,000 shots each. The ten Z terms share one histogram, a
 | Raw | -1.098289513151 | **38.56 mHa** |
 | ZNEPro | -1.109348727405 | **27.50 mHa** |
 
-Chemical accuracy for this comparison is 1.6 mHa. Both the raw and the mitigated energies miss that line. Basis receipts: `task-86722d9a-b3fb-48cb-942d-ae17d3923527` (10 Z terms, 8,100 EMS), `task-ca42bbdc-b651-4461-912d-2df63fc5c05f`, `task-f15ca98e-8bd8-4f41-b318-7c554c220b03`, `task-163b4189-1797-45e4-9c57-09923ac6ceda`, `task-5b40a7f6-3f03-4a44-a121-f5f76aa3b2bd`.
+Chemical accuracy for this comparison is 1.6 mHa. Both the raw and the mitigated energies miss that line. Basis receipts: `task-86722d9a-b3fb-48cb-942d-ae17d3923527` (10 Z terms; tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS), `task-ca42bbdc-b651-4461-912d-2df63fc5c05f`, `task-f15ca98e-8bd8-4f41-b318-7c554c220b03`, `task-163b4189-1797-45e4-9c57-09923ac6ceda`, `task-5b40a7f6-3f03-4a44-a121-f5f76aa3b2bd`.
 
 ### Dynamic mid-circuit `if`
 
 The Guppy program builds a Bell pair, measures one qubit, resets it, and applies `X` when the classical bit is set. The OpenQASM text still contains `if(m[0]==1)` and `reset`. Engine `0.2.0` rejects that text with `not a real number: m[0]==1`. `sanitize_dynamic_qasm` drops the `if (...)` prefix and the `reset` line and keeps the gate body.
 
-Unsanitized fallback on the Bell correlator: `task-5a9268d5-3589-4342-859b-a5f686f4b30e`, raw 0.967500, ZNEPro 0.983168, 8,100 EMS, ideal correlator 1. Sanitized smoke, 2,000 Guppy shots: `task-fb471a21-cb70-4270-bb2a-c15d7d287a7e`, ZNEPro 0.968, **2,100 EMS**, matching `estimate_ems(2000, 1)`.
+Unsanitized fallback on the Bell correlator: `task-5a9268d5-3589-4342-859b-a5f686f4b30e`, raw 0.967500, ZNEPro 0.983168, ideal correlator 1. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS. Sanitized smoke, 2,000 Guppy shots: `task-fb471a21-cb70-4270-bb2a-c15d7d287a7e`, ZNEPro 0.968, **2,100 EMS** under that same recorded meter, matching the pinned `estimate_ems(2000, 1)`.
 
 ## Tests
 
@@ -119,4 +123,4 @@ Unsanitized fallback on the Bell correlator: `task-5a9268d5-3589-4342-859b-a5f68
 pytest tests/test_guppy_benchmarks_dry_run.py
 ```
 
-The test checks `estimate_ems(8000, 10) == 8100`, `sanitize_dynamic_qasm` (the conditional gate body and `rz(0.45*pi)` stay, `if` and `reset` go), Steane syndrome post-selection, and `run_all.py --dry-run --shots 4` with `ZNEPRO_API_KEY` removed from the child environment.
+The test checks the archived pin `estimate_ems(8000, 10) == 8100`, `sanitize_dynamic_qasm` (the conditional gate body and `rz(0.45*pi)` stay, `if` and `reset` go), Steane syndrome post-selection, and `run_all.py --dry-run --shots 4` with `ZNEPRO_API_KEY` removed from the child environment. Tickets billed 8,100 EMS under the meter in force when they were recorded; the current Engine 0.2.0 meter is max(100, round(min(shots, 4000) * w(N_active))) EMS.
