@@ -1,0 +1,1232 @@
+{
+ "format": "ibm_backend_properties",
+ "calibration_snapshot": {
+  "format": "ibm_backend_properties",
+  "properties": {
+   "backend_name": "synthetic_superconducting_like",
+   "backend_version": "1.0.0",
+   "last_update_date": "2026-12-19T00:00:00+00:00",
+   "qubits": [
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "name": "T1",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "T2",
+      "unit": "us",
+      "value": 1000000.0
+     },
+     {
+      "name": "readout_error",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas0_prep1",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "prob_meas1_prep0",
+      "unit": "",
+      "value": 0.015
+     },
+     {
+      "name": "readout_length",
+      "unit": "ns",
+      "value": 1000
+     }
+    ]
+   ],
+   "gates": [
+    {
+     "gate": "sx",
+     "qubits": [
+      0
+     ],
+     "name": "sx0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      0
+     ],
+     "name": "x0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      0
+     ],
+     "name": "id0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      0
+     ],
+     "name": "rz0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      0
+     ],
+     "name": "measure0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      1
+     ],
+     "name": "sx1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      1
+     ],
+     "name": "x1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      1
+     ],
+     "name": "id1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      1
+     ],
+     "name": "rz1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      1
+     ],
+     "name": "measure1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      2
+     ],
+     "name": "sx2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      2
+     ],
+     "name": "x2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      2
+     ],
+     "name": "id2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      2
+     ],
+     "name": "rz2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      2
+     ],
+     "name": "measure2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      3
+     ],
+     "name": "sx3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      3
+     ],
+     "name": "x3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      3
+     ],
+     "name": "id3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      3
+     ],
+     "name": "rz3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      3
+     ],
+     "name": "measure3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      4
+     ],
+     "name": "sx4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      4
+     ],
+     "name": "x4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      4
+     ],
+     "name": "id4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      4
+     ],
+     "name": "rz4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      4
+     ],
+     "name": "measure4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      5
+     ],
+     "name": "sx5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      5
+     ],
+     "name": "x5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      5
+     ],
+     "name": "id5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      5
+     ],
+     "name": "rz5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      5
+     ],
+     "name": "measure5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      6
+     ],
+     "name": "sx6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      6
+     ],
+     "name": "x6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      6
+     ],
+     "name": "id6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      6
+     ],
+     "name": "rz6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      6
+     ],
+     "name": "measure6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "sx",
+     "qubits": [
+      7
+     ],
+     "name": "sx7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "x",
+     "qubits": [
+      7
+     ],
+     "name": "x7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.00019999999999999998
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "id",
+     "qubits": [
+      7
+     ],
+     "name": "id7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 32
+      }
+     ]
+    },
+    {
+     "gate": "rz",
+     "qubits": [
+      7
+     ],
+     "name": "rz7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.0
+      }
+     ]
+    },
+    {
+     "gate": "measure",
+     "qubits": [
+      7
+     ],
+     "name": "measure7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.015
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      0,
+      1
+     ],
+     "name": "cz0_1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      1,
+      0
+     ],
+     "name": "cz1_0",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      1,
+      2
+     ],
+     "name": "cz1_2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      2,
+      1
+     ],
+     "name": "cz2_1",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      2,
+      3
+     ],
+     "name": "cz2_3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      3,
+      2
+     ],
+     "name": "cz3_2",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      3,
+      4
+     ],
+     "name": "cz3_4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      4,
+      3
+     ],
+     "name": "cz4_3",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      4,
+      5
+     ],
+     "name": "cz4_5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      5,
+      4
+     ],
+     "name": "cz5_4",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      5,
+      6
+     ],
+     "name": "cz5_6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      6,
+      5
+     ],
+     "name": "cz6_5",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      6,
+      7
+     ],
+     "name": "cz6_7",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    },
+    {
+     "gate": "cz",
+     "qubits": [
+      7,
+      6
+     ],
+     "name": "cz7_6",
+     "parameters": [
+      {
+       "name": "gate_error",
+       "unit": "",
+       "value": 0.012714939369244505
+      },
+      {
+       "name": "gate_length",
+       "unit": "ns",
+       "value": 68
+      }
+     ]
+    }
+   ],
+   "general": []
+  }
+ }
+}
